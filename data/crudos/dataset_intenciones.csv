@@ -1,0 +1,41 @@
+texto,intencion
+¿Cuántos ciclos tiene un programa de estudios?,consultar_programa_estudios
+¿Entre cuántos ciclos comprenden los programas?,consultar_programa_estudios
+¿Cuál es la duración de un programa de pregrado?,consultar_programa_estudios
+¿De cuántos ciclos consta una carrera?,consultar_programa_estudios
+¿Cuántas semanas dura cada período lectivo regular?,consultar_periodo_lectivo
+¿Cuál es la duración en semanas de un período lectivo?,consultar_periodo_lectivo
+¿Cuánto dura un ciclo regular?,consultar_periodo_lectivo
+¿Qué duración tienen los períodos lectivos regulares?,consultar_periodo_lectivo
+¿Cuántas horas académicas equivale un crédito?,consultar_creditos
+¿Qué es un crédito académico?,consultar_creditos
+¿A cuántas horas equivale un crédito de teoría?,consultar_creditos
+¿Cómo se mide un crédito?,consultar_creditos
+¿Cuál es la nota mínima para aprobar?,consultar_evaluacion
+¿Qué nota necesito para aprobar una asignatura?,consultar_evaluacion
+¿Cuál es la calificación mínima aprobatoria?,consultar_evaluacion
+¿Con cuánto apruebo un curso?,consultar_evaluacion
+¿Cómo solicito el retiro de una asignatura?,consultar_retiro
+¿Hasta cuándo puedo retirarme de un curso?,consultar_retiro
+¿Cuál es el proceso para retiro de asignatura?,consultar_retiro
+¿Puedo retirarme de una materia?,consultar_retiro
+¿Qué pasa si desapruebo un curso por tercera vez?,consultar_sanciones
+¿Cuántas veces puedo desaprobar una asignatura?,consultar_sanciones
+¿Qué consecuencias hay si desapruebo por cuarta vez?,consultar_sanciones
+¿Me expulsan si jalo muchas veces un curso?,consultar_sanciones
+¿Cómo se realiza la convalidación de cursos?,consultar_convalidacion
+¿Puedo convalidar asignaturas de otra universidad?,consultar_convalidacion
+¿Cuántos créditos puedo convalidar como máximo?,consultar_convalidacion
+¿Qué requisitos necesito para convalidar?,consultar_convalidacion
+¿Cuántos créditos necesito para ser estudiante regular?,consultar_matricula
+¿Puedo matricularme si tengo deudas?,consultar_matricula
+¿Cómo se determina mi turno de matrícula?,consultar_matricula
+¿Cuál es el proceso de matrícula?,consultar_matricula
+¿Qué es el promedio ponderado?,consultar_promedio
+¿Cómo se calcula mi promedio ponderado?,consultar_promedio
+¿Cómo obtengo mi promedio del ciclo?,consultar_promedio
+¿Qué incluye el cálculo del promedio ponderado?,consultar_promedio
+¿Puedo rendir examen de rezagado?,consultar_examenes
+¿Cuántos exámenes de rezagado puedo dar?,consultar_examenes
+¿Qué necesito para rendir rezagado?,consultar_examenes
+¿Cuánto cuesta un examen de rezagado?,consultar_examenes

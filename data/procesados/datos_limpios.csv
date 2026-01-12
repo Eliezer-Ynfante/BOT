@@ -1,0 +1,41 @@
+texto,intencion,texto_limpio
+¿Cuántos ciclos tiene un programa de estudios?,consultar_programa_estudios,cuántos ciclos tiene un programa de estudios
+¿Entre cuántos ciclos comprenden los programas?,consultar_programa_estudios,entre cuántos ciclos comprenden los programas
+¿Cuál es la duración de un programa de pregrado?,consultar_programa_estudios,cuál es la duración de un programa de pregrado
+¿De cuántos ciclos consta una carrera?,consultar_programa_estudios,de cuántos ciclos consta una carrera
+¿Cuántas semanas dura cada período lectivo regular?,consultar_periodo_lectivo,cuántas semanas dura cada período lectivo regular
+¿Cuál es la duración en semanas de un período lectivo?,consultar_periodo_lectivo,cuál es la duración en semanas de un período lectivo
+¿Cuánto dura un ciclo regular?,consultar_periodo_lectivo,cuánto dura un ciclo regular
+¿Qué duración tienen los períodos lectivos regulares?,consultar_periodo_lectivo,qué duración tienen los períodos lectivos regulares
+¿Cuántas horas académicas equivale un crédito?,consultar_creditos,cuántas horas académicas equivale un crédito
+¿Qué es un crédito académico?,consultar_creditos,qué es un crédito académico
+¿A cuántas horas equivale un crédito de teoría?,consultar_creditos,a cuántas horas equivale un crédito de teoría
+¿Cómo se mide un crédito?,consultar_creditos,cómo se mide un crédito
+¿Cuál es la nota mínima para aprobar?,consultar_evaluacion,cuál es la nota mínima para aprobar
+¿Qué nota necesito para aprobar una asignatura?,consultar_evaluacion,qué nota necesito para aprobar una asignatura
+¿Cuál es la calificación mínima aprobatoria?,consultar_evaluacion,cuál es la calificación mínima aprobatoria
+¿Con cuánto apruebo un curso?,consultar_evaluacion,con cuánto apruebo un curso
+¿Cómo solicito el retiro de una asignatura?,consultar_retiro,cómo solicito el retiro de una asignatura
+¿Hasta cuándo puedo retirarme de un curso?,consultar_retiro,hasta cuándo puedo retirarme de un curso
+¿Cuál es el proceso para retiro de asignatura?,consultar_retiro,cuál es el proceso para retiro de asignatura
+¿Puedo retirarme de una materia?,consultar_retiro,puedo retirarme de una materia
+¿Qué pasa si desapruebo un curso por tercera vez?,consultar_sanciones,qué pasa si desapruebo un curso por tercera vez
+¿Cuántas veces puedo desaprobar una asignatura?,consultar_sanciones,cuántas veces puedo desaprobar una asignatura
+¿Qué consecuencias hay si desapruebo por cuarta vez?,consultar_sanciones,qué consecuencias hay si desapruebo por cuarta vez
+¿Me expulsan si jalo muchas veces un curso?,consultar_sanciones,me expulsan si jalo muchas veces un curso
+¿Cómo se realiza la convalidación de cursos?,consultar_convalidacion,cómo se realiza la convalidación de cursos
+¿Puedo convalidar asignaturas de otra universidad?,consultar_convalidacion,puedo convalidar asignaturas de otra universidad
+¿Cuántos créditos puedo convalidar como máximo?,consultar_convalidacion,cuántos créditos puedo convalidar como máximo
+¿Qué requisitos necesito para convalidar?,consultar_convalidacion,qué requisitos necesito para convalidar
+¿Cuántos créditos necesito para ser estudiante regular?,consultar_matricula,cuántos créditos necesito para ser estudiante regular
+¿Puedo matricularme si tengo deudas?,consultar_matricula,puedo matricularme si tengo deudas
+¿Cómo se determina mi turno de matrícula?,consultar_matricula,cómo se determina mi turno de matrícula
+¿Cuál es el proceso de matrícula?,consultar_matricula,cuál es el proceso de matrícula
+¿Qué es el promedio ponderado?,consultar_promedio,qué es el promedio ponderado
+¿Cómo se calcula mi promedio ponderado?,consultar_promedio,cómo se calcula mi promedio ponderado
+¿Cómo obtengo mi promedio del ciclo?,consultar_promedio,cómo obtengo mi promedio del ciclo
+¿Qué incluye el cálculo del promedio ponderado?,consultar_promedio,qué incluye el cálculo del promedio ponderado
+¿Puedo rendir examen de rezagado?,consultar_examenes,puedo rendir examen de rezagado
+¿Cuántos exámenes de rezagado puedo dar?,consultar_examenes,cuántos exámenes de rezagado puedo dar
+¿Qué necesito para rendir rezagado?,consultar_examenes,qué necesito para rendir rezagado
+¿Cuánto cuesta un examen de rezagado?,consultar_examenes,cuánto cuesta un examen de rezagado
