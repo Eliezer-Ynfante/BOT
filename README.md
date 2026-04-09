@@ -157,28 +157,5 @@ python .\src\motor_inferencia.py
 - `src/ranking.py` está vacío (archivo placeholder). Si necesitas rankeo semántico adicional o mejorar el scoring, implementarlo aquí.
 
 ---
-
-## ✅ Sugerencias / Próximos pasos (mejoras)
-
-- Añadir NER/recuperación semántica con embeddings (OpenAI / SentenceTransformers) para mejor RAG.
-- Agregar validaciones automáticas o tests unitarios.
-- Implementar paginación y fragmentación más avanzada en RAG (dividir en secciones y subsecciones).
-- Agregar autenticación y registros de uso en `logs/`.
-
----
-
-## Contribuciones
-
-Todo aporte es bienvenido. Puedes:
-- Abrir issues para bug reports o mejoras.
-- Crear PRs con correcciones o nuevos features.
-
----
-
-## Licencia
-
-No se ha indicado una licencia en este repositorio. Si lo deseas, añade un archivo `LICENSE` y actualiza este README con los detalles.
-
----
-
-¿Deseas que añada: ejemplos de tests, integración CI, o que cree un `Makefile`/scripts para automatizar los pasos de procesar/entrenar/desplegar? Si quieres, también puedo añadir una sección con comandos listos para ejecutar en Linux/macOS. 
+## Importante
+- El proyecto es basico y solo sirve para leer archivos y preguntas comunes que se le establezcan para su entrenamiento y posterior procesamiento.
